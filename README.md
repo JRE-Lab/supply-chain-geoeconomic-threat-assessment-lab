@@ -13,3 +13,12 @@ In this lab you will:
 - **Analyse and brief:** Write an analytic note summarising the findings, including confidence levels and assumptions. Provide recommendations for diversification or mitigation.
 
 All data used in this lab comes from public sources. By applying structured OSINT fusion, you can reveal hidden dependencies and geoeconomic risks in supply chains without access to proprietary information.
+
+## Run the code
+
+```bash
+pip install -r lab/requirements.txt
+python lab/src/pipeline.py
+```
+
+Results are written to `outputs/`, including the brief.

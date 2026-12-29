@@ -1,6 +1,6 @@
 # Supply-Chain & Geoeconomic Threat Assessment Lab
 
-This repository contains materials for a supply‑chain and geoeconomic threat assessment lab. It guides you through assessing geopolitical and economic risks within supply chains by fusing multiple public data sources such as corporate registries, shipping manifests, sanctions lists, trade data and economic indicators. The lab emphasises OSINT tradecraft—intelligence is produced by collecting and analysing only publicly available information.
+This repository contains materials for a supply‑chain and geoeconomic threat assessment lab. It guides you through assessing geopolitical and economic risks within supply chains by fusing multiple public data sources such as corporate registries, shipping manifests, sanctions lists, trade data and economic indicators. The lab emphasises OSINT tradecraft-intelligence is produced by collecting and analysing only publicly available information.
 
 ## Overview
 
